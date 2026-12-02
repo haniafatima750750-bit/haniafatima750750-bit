@@ -1,8 +1,15 @@
-# Hi there, I'm Hania Fatima 👋
+<!-- Top Sky Banner -->
+<p align="center">
+  <img src="./HANIA%20FATIMA.png" width="100%" alt="Hania Fatima Header" />
+</p>
 
-I am a driven student and an intermediate web developer passionate about building clean interfaces, solving complex logic problems, and mastering modern technologies. Welcome to my profile!
+<!-- Animated Subheader -->
+<p align="center">
+  <img src="./typing.svg" alt="Subheader" />
+</p>
 
 ---
+
 
 ### 🚀 About Me
 
