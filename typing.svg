@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 45" width="700" height="45">
+  <style>
+    .text {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 18px;
+      font-weight: 600;
+      fill: #7dd3fc;
+    }
+    .cursor {
+      fill: #7dd3fc;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+  <text x="50%" y="28" text-anchor="middle" class="text">
+    Hi, I'm Hania Fatima · Web Developer &amp; Creative Designer ▎
+  </text>
+</svg>
