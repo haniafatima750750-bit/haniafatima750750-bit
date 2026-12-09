@@ -8,11 +8,7 @@
   <img src="./typing.svg" alt="Subheader" />
 </p>
 
----
 
-<p align="center">
-  <img src="./about-me.svg" alt="About Hania Fatima" />
-</p>
 
 ### 🚀 About Me
 
