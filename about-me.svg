@@ -1,0 +1,50 @@
+<svg fill="none" viewBox="0 0 800 260" width="800" height="260" xmlns="http://w3.org">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://w3.org">
+      <style>
+        .card {
+          background: linear-gradient(135deg, #101926 0%, #162436 100%);
+          border: 1px solid #38bdf844;
+          border-radius: 14px;
+          padding: 20px 26px;
+          font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, monospace;
+          color: #e2e8f0;
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+        }
+        .header {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          margin-bottom: 16px;
+          border-bottom: 1px solid #38bdf822;
+          padding-bottom: 10px;
+        }
+        .dot { width: 11px; height: 11px; border-radius: 50%; }
+        .d1 { background: #7dd3fc; }
+        .d2 { background: #bae6fd; }
+        .d3 { background: #e0f2fe; }
+        .title {
+          margin-left: 8px;
+          font-size: 13px;
+          color: #7dd3fc;
+          letter-spacing: 0.5px;
+        }
+        .row { margin: 9px 0; font-size: 14px; line-height: 1.5; }
+        .key { color: #7dd3fc; font-weight: 600; }
+      </style>
+
+      <div class="card">
+        <div class="header">
+          <div class="dot d1"></div>
+          <div class="dot d2"></div>
+          <div class="dot d3"></div>
+          <span class="title">☁️ hania_fatima — about_me.sh</span>
+        </div>
+        <div class="row"><span class="key">🩵 Focus:</span> Bridging the gap between software development &amp; functional design</div>
+        <div class="row"><span class="key">🫧 Education:</span> Expanding computer science foundations &amp; technical skills</div>
+        <div class="row"><span class="key">✨ Mindset:</span> Enthusiastic about continuous learning, exploration &amp; problem-solving</div>
+        <div class="row"><span class="key">🌊 Current Goal:</span> Elevating web design &amp; development through real-world projects</div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>
