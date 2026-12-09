@@ -11,7 +11,7 @@
 ---
 
 <p align="center">
-  <img src="./about-me.svg?v=2" alt="About Hania Fatima" />
+  <img src="./about.svg" alt="About Hania Fatima" />
 </p>
 
 ---
