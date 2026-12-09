@@ -8,14 +8,11 @@
   <img src="./typing.svg" alt="Subheader" />
 </p>
 
+---
 
-
-### 🚀 About Me
-
-- 🏢 **Focus:** Bridging the gap between software development and functional design.
-- 🎓 **Education:** Actively expanding my computer science foundations and technical skills.
-- 💡 **Mindset:** Enthusiastic about continuous learning, exploration, and problem-solving.
-- 🚀 **Current Goal:** Elevating my web design and development capabilities through real-world projects.
+<p align="center">
+  <img src="./about-me.svg" alt="About Hania Fatima" />
+</p>
 
 ---
 
