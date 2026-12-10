@@ -1,7 +1,4 @@
-<img width="581" height="140" alt="image" src="https://github.com/user-attachments/assets/0f833cda-3e65-4a7e-8948-9ac5c57eda06" /><!-- Top Sky Banner -->
-<p align="center">
-  <img src="./HANIA%20FATIMA.png" width="100%" alt="Hania Fatima Header" />
-</p>
+
 
 <!-- Animated Subheader -->
 <p align="center">
