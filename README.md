@@ -26,9 +26,9 @@
 ---
 ### 🐍 Contribution Activity
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="github-snake" src="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/haniafatima750750-bit/haniafatima750750-bit/refs/heads/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/haniafatima750750-bit/haniafatima750750-bit/refs/heads/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/haniafatima750750-bit/haniafatima750750-bit/refs/heads/output/github-contribution-grid-snake.svg" />
 </picture>
 
 
