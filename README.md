@@ -42,7 +42,10 @@
   - *Core Domains:* Python Programming, Web & Cloud Development, AI & Prompt Engineering, and Mobile App Development.
 
 ---
+![Let's Connect Banner](HANIA%20FATIMA.gif)
 
+
+---
 - 📫 **Contact:** Reach out via email at [haniafatima750750@gmail.com](mailto:haniafatima750750@gmail.com)
 - 💼 **LinkedIn:** Connect with me on [LinkedIn](https://linkedin.com)
 
