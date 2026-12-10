@@ -1,4 +1,4 @@
-<!-- Top Sky Banner -->
+<img width="581" height="140" alt="image" src="https://github.com/user-attachments/assets/0f833cda-3e65-4a7e-8948-9ac5c57eda06" /><!-- Top Sky Banner -->
 <p align="center">
   <img src="./HANIA%20FATIMA.png" width="100%" alt="Hania Fatima Header" />
 </p>
@@ -24,6 +24,17 @@
 - 💼 **LinkedIn:** Connect with me on [LinkedIn](https://linkedin.com)
 
 ---
+### 🐍 Contribution Activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="github-snake" src="https://githubusercontent.com" />
+</picture>
+
+
+
+
+
 ### 🛠️ Technical Skills & Tools
 
 **Core Programming & Web Dev**
